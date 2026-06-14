@@ -19,7 +19,10 @@ int main() {
       }
       
       int a = 10;
-      int b = 20;     
+      int b = 20;
+      printf("Jay Bharat\n");
+      printf("Jay Jodjawala\n");
+      printf("new branch");
       return 0;
       // staging area 
 
