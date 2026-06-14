@@ -17,7 +17,9 @@ int main() {
             printf("\n");
 
       }
-
+      
+      int a = 10;
+     
       return 0;
       // staging area 
 
