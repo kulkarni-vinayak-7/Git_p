@@ -26,6 +26,7 @@ int main() {
 
       int res = a + b;
       printf("res = %d",res);
+      printf("I am Vinayaka\n");
       return 0;
       // staging area 
 
