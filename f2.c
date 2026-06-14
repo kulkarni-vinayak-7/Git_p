@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+
+      int rows;
+      printf("Enter the number of rows : ");
+      scanf("%d",&rows);
+
+      for(int r = 1; r<=rows; r++) {
+
+            for(int c = 1; c<=r; c++) {
+
+                  printf("* ");
+
+            }
+
+            printf("\n");
+
+      }
+
+      return 0;
+      // staging area 
+
+
+}
