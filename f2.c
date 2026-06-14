@@ -23,6 +23,9 @@ int main() {
       printf("Jay Bharat\n");
       printf("Jay Jodjawala\n");
       printf("new branch");
+
+      int res = a + b;
+      printf("res = %d",res);
       return 0;
       // staging area 
 
